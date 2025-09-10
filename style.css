@@ -1,0 +1,47 @@
+.img2 {
+  position: absolute;
+  background-color: aqua;
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  z-index: 2;
+  top: 100;
+  right: 100;
+  left: 100;
+}
+.img {
+  position: absolute;
+  z-index: 1;
+}
+.f1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: darkslateblue;
+  border-radius: 2%;
+}
+.sent {
+  display: flex;
+  justify-content: end;
+  flex-direction: column;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.p {
+  width: 450px;
+  margin-left: -50px;
+  text-align: center;
+ }
+ .money{
+display: flex;
+justify-content: center;
+width: 350px;
+margin left: px;
+margin: top -10px;
+width: 270;
+font-size large
+ }
